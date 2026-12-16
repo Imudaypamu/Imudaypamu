@@ -229,6 +229,7 @@ JNTUK University, Andhra Pradesh<br>
 </div>
 
 <br>
+
 ## 🤝 Let's connect
 
 Open to data engineering roles and collaborations. If you're building something data-driven, I'd love to hear about it.
