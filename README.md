@@ -216,11 +216,11 @@ JNTUK University, Andhra Pradesh<br>
 
 <br><br>
 
-<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details with join date" width="49%">
-<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Total commits, stars, PRs and issues" width="49%">
-<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" width="49%">
-<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commits per language" width="49%">
-<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time of day" width="60%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Imudaypamu&theme=tokyonight" alt="Profile details with join date" width="49%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Imudaypamu&theme=tokyonight" alt="Total commits, stars, PRs and issues" width="49%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Imudaypamu&theme=tokyonight" alt="Repos per language" width="49%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Imudaypamu&theme=tokyonight" alt="Most commits per language" width="49%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Imudaypamu&theme=tokyonight&utcOffset=5.5" alt="Productive time of day" width="60%">
 
 <img src="https://streak-stats.demolab.com?user=Imudaypamu&theme=tokyonight&hide_border=true" alt="GitHub streak">
 
@@ -247,4 +247,5 @@ Open to data engineering roles and collaborations. If you're building something 
 <sub>© 2026 Uday Kiran Pamu. All Rights Reserved.</sub>
 
 </div>
+
 
