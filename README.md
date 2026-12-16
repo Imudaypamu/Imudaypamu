@@ -210,8 +210,17 @@ JNTUK University, Andhra Pradesh<br>
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Imudaypamu&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Imudaypamu&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
+<img src="https://img.shields.io/badge/Joined_GitHub-20_Aug_2020-181717?style=for-the-badge&logo=github&logoColor=white" alt="Joined GitHub 20 Aug 2020">
+<img src="https://img.shields.io/badge/On_GitHub-6%2B_years-6d5df0?style=for-the-badge&logo=github&logoColor=white" alt="6+ years on GitHub">
+<img src="https://img.shields.io/github/followers/Imudaypamu?style=for-the-badge&logo=github&label=Followers&color=0c1120" alt="Followers">
+
+<br><br>
+
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details with join date" width="49%">
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Total commits, stars, PRs and issues" width="49%">
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" width="49%">
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commits per language" width="49%">
+<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time of day" width="60%">
 
 <img src="https://streak-stats.demolab.com?user=Imudaypamu&theme=tokyonight&hide_border=true" alt="GitHub streak">
 
@@ -220,7 +229,6 @@ JNTUK University, Andhra Pradesh<br>
 </div>
 
 <br>
-
 ## 🤝 Let's connect
 
 Open to data engineering roles and collaborations. If you're building something data-driven, I'd love to hear about it.
@@ -238,3 +246,4 @@ Open to data engineering roles and collaborations. If you're building something 
 <sub>© 2026 Uday Kiran Pamu. All Rights Reserved.</sub>
 
 </div>
+
